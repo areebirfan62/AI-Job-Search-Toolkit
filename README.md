@@ -4,6 +4,10 @@
 
 A customizable, context-aware AI workflow that helps students and professionals discover, evaluate, tailor, apply to and track job opportunities — without requiring premium job-board subscriptions.
 
+### Get Started
+
+[📦 Download Toolkit](https://github.com/areebirfan62/AI-Job-Search-Toolkit/archive/refs/heads/main.zip) | [📖 Quick-Start Guide](Quick_Start_Manual.pdf)
+
 ![AI Job Search Workflow](AI-Powered%20Job%20Search%20Toolkit%20Workflow.png)
 
 ## Key Features
